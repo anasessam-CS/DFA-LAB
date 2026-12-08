@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "For the research algorithm, cite the paper listed in preferred-citation."
+title: "DFA Lab: Aggregation-based DFA Minimization"
+type: software
+authors:
+  - family-names: Mohamed
+    given-names: Anas Essam
+abstract: "An educational Python and Tkinter implementation of aggregation-based minimization specialized to complete deterministic finite automata."
+preferred-citation:
+  type: article
+  title: "Aggregation-based minimization of finite state automata"
+  authors:
+    - family-names: Björklund
+      given-names: Johanna
+    - family-names: Cleophas
+      given-names: Loek
+  journal: "Acta Informatica"
+  year: 2021
+  volume: "58"
+  start: "177"
+  end: "194"
+  doi: "10.1007/s00236-019-00363-5"

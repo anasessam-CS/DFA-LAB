@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">DFA Lab: the included four-state example reduces to two classes</title>
+  <desc id="desc">G0 contains A and B and is the nonaccepting start state. G1 contains C and D and is accepting. From either state, a goes to G0 and b goes to G1.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#152a46"/></linearGradient>
+    <radialGradient id="cyan" cx=".28" cy=".22" r=".9"><stop stop-color="#c5ffff"/><stop offset=".22" stop-color="#53ded8"/><stop offset=".62" stop-color="#13788e"/><stop offset="1" stop-color="#0b263e"/></radialGradient>
+    <radialGradient id="violet" cx=".28" cy=".22" r=".9"><stop stop-color="#f0e5ff"/><stop offset=".22" stop-color="#b6a0ff"/><stop offset=".62" stop-color="#6f46af"/><stop offset="1" stop-color="#251d4b"/></radialGradient>
+    <marker id="head-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6ce9e0"/></marker>
+    <marker id="head-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#baa7ff"/></marker>
+  </defs>
+  <rect width="1200" height="430" rx="22" fill="url(#bg)"/>
+  <rect width="5" height="430" fill="#63dfd5"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="63" fill="#72e7df" font-size="13" font-weight="700" letter-spacing="2">AUTOMATA RESEARCH PROJECT</text>
+    <text x="52" y="141" fill="#f0f5ff" font-size="63" font-weight="700">DFA Lab</text>
+    <text x="56" y="194" fill="#b5c6dd" font-size="22">Aggregation-based minimization</text>
+    <text x="56" y="230" fill="#b5c6dd" font-size="22">with Python and Tkinter</text>
+    <text x="53" y="313" fill="#75e8df" font-size="49" font-weight="700">4 states → 2 classes</text>
+    <text x="56" y="348" fill="#9bafcb" font-size="17">Included example, same accepted language</text>
+    <g fill="none" stroke-width="2.4">
+      <path d="M730 200Q845 100 960 200" stroke="#6ce9e0" marker-end="url(#head-cyan)"/>
+      <path d="M960 260Q845 360 730 260" stroke="#baa7ff" marker-end="url(#head-violet)"/>
+      <path d="M630 177C550 67 715 67 710 177" stroke="#6ce9e0" marker-end="url(#head-cyan)"/>
+      <path d="M980 177C900 67 1065 67 1060 177" stroke="#baa7ff" marker-end="url(#head-violet)"/>
+      <path d="M545 230H604" stroke="#d5e6f7" marker-end="url(#head-cyan)"/>
+    </g>
+    <g font-size="21" font-weight="700"><text x="837" y="133" fill="#7bf0e7">b</text><text x="837" y="342" fill="#c2afff">a</text><text x="653" y="91" fill="#7bf0e7">a</text><text x="1003" y="91" fill="#c2afff">b</text></g>
+    <text x="546" y="214" fill="#a8bdd5" font-size="14">start</text>
+    <ellipse cx="670" cy="303" rx="57" ry="12" fill="#030a15" opacity=".7"/>
+    <ellipse cx="1020" cy="303" rx="57" ry="12" fill="#030a15" opacity=".7"/>
+    <circle cx="670" cy="230" r="63" fill="url(#cyan)" stroke="#71e5df"/>
+    <circle cx="1020" cy="230" r="63" fill="url(#violet)" stroke="#c3b1fc"/>
+    <circle cx="1020" cy="230" r="54" fill="none" stroke="#e4dbff" stroke-width="2" opacity=".85"/>
+    <text x="670" y="242" text-anchor="middle" fill="#fff" font-size="34" font-weight="700">G0</text>
+    <text x="1020" y="242" text-anchor="middle" fill="#fff" font-size="34" font-weight="700">G1</text>
+    <text x="670" y="344" text-anchor="middle" fill="#a7d8df" font-size="18">{A, B}</text>
+    <text x="1020" y="344" text-anchor="middle" fill="#c8b8ef" font-size="18">{C, D}</text>
+    <text x="845" y="397" text-anchor="middle" fill="#9bafcb" font-size="17">Language: words over {a, b} ending in b</text>
+  </g>
+</svg>

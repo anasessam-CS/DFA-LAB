@@ -1,0 +1,104 @@
+{
+  "original": {
+    "states": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "alphabet": [
+      "a",
+      "b"
+    ],
+    "delta": {
+      "A": {
+        "a": "B",
+        "b": "C"
+      },
+      "B": {
+        "a": "A",
+        "b": "D"
+      },
+      "C": {
+        "a": "B",
+        "b": "C"
+      },
+      "D": {
+        "a": "A",
+        "b": "D"
+      }
+    },
+    "start": "A",
+    "final": [
+      "C",
+      "D"
+    ]
+  },
+  "reduced": {
+    "states": [
+      "G0",
+      "G1"
+    ],
+    "alphabet": [
+      "a",
+      "b"
+    ],
+    "delta": {
+      "G0": {
+        "a": "G0",
+        "b": "G1"
+      },
+      "G1": {
+        "a": "G0",
+        "b": "G1"
+      }
+    },
+    "start": "G0",
+    "final": [
+      "G1"
+    ]
+  },
+  "classes": {
+    "G0": [
+      "A",
+      "B"
+    ],
+    "G1": [
+      "C",
+      "D"
+    ]
+  },
+  "removed_unreachable": [],
+  "language_equivalence": "verified by exact product exploration",
+  "trace": {
+    "word": "aab",
+    "steps": [
+      [
+        0,
+        "ε",
+        "A",
+        "G0"
+      ],
+      [
+        1,
+        "a",
+        "B",
+        "G0"
+      ],
+      [
+        2,
+        "a",
+        "A",
+        "G0"
+      ],
+      [
+        3,
+        "b",
+        "C",
+        "G1"
+      ]
+    ],
+    "finished": true,
+    "accepted": true
+  }
+}

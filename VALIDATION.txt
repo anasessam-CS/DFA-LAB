@@ -1,0 +1,11 @@
+DFA GUI project validation
+Python 3.12.16, headless Linux execution environment.
+Original dfa_minimizer_short.py: byte-identical to the supplied 90-line source.
+12 unit tests: PASS.
+All 511 binary words of lengths 0-8: PASS.
+120 seeded random complete DFAs, 1-8 states, seed 24030042: PASS against an independent partition-refinement oracle.
+Empty word acceptance/rejection, empty language, unreachable states, reachable rejecting sink, invalid input: PASS.
+Controller events: Play completion, timer cancellation when editing, stale-result invalidation, disabled controls: PASS using a deterministic scheduler.
+Python syntax compilation: PASS for all four Python files.
+Visual verification: the actual Tk window could not be opened because this environment has no display server. Windows appearance and native GUI interaction have not been executed here.
+Core SHA-256: e780907d2fefa25c0544e652bf7bbf70722c5ec3006513f0875a6a8ea86ab6df
